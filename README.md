@@ -1,6 +1,6 @@
 # Personal Blog
 
-Run `bash build.sh` for a production build. It builds Jekyll, fetches the latest `field-notes-voice-trailer` branch from [the game repository](https://github.com/ibercovich/pdoom-tactics-game), and places the playable campaign in `_site/pdoom-tactics/`. Cloudflare Pages publishes `_site`. Rebuild the blog to pick up a new game revision.
+Run `bash build.sh` for a production build. It builds Jekyll, fetches the latest `field-notes-voice-trailer` branch from [the game repository](https://github.com/ibercovich/pdoom-tactics-game), and places the playable campaign in `_site/pdoom-tactics/`. It also fetches the build guide from the `main` branch of [Alan's Heart](https://github.com/ibercovich/alans-heart) and places it at `_site/alans-heart/`. Cloudflare Pages publishes `_site`. Rebuild the blog to pick up a new revision of either project.
 
 ### Update April 2024
 
