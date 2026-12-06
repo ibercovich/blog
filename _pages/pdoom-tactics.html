@@ -1,0 +1,29 @@
+---
+layout: null
+title: p(doom) Tactics
+permalink: /pdoom-tactics/
+---
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>{{ page.title }}</title>
+  <link rel="icon" href="https://pdoom.cc/assets/logo/mark.svg" type="image/svg+xml">
+  <style>
+    html, body, iframe { width: 100%; height: 100%; margin: 0; }
+    body { background: #080d11; color: white; }
+    iframe { display: block; border: 0; }
+  </style>
+</head>
+<body>
+  <noscript>This game requires JavaScript.</noscript>
+  <iframe title="p(doom) Tactics" allow="autoplay; fullscreen" allowfullscreen></iframe>
+  <script>
+    const game = new URL('https://pdoom.cc/');
+    game.search = window.location.search;
+    game.hash = window.location.hash;
+    document.querySelector('iframe').src = game.href;
+  </script>
+</body>
+</html>
