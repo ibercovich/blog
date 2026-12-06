@@ -1,5 +1,7 @@
 # Personal Blog
 
+Run `bash build.sh` for a production build. It builds Jekyll, fetches the latest `field-notes-voice-trailer` branch from [the game repository](https://github.com/ibercovich/pdoom-tactics-game), and places the playable campaign in `_site/pdoom-tactics/`. Cloudflare Pages publishes `_site`. Rebuild the blog to pick up a new game revision.
+
 ### Update April 2024
 
 Added Decap CMS to be able to edit posts without dealing directly with the repo. The site is hosted on Cloudflare Pages.

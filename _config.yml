@@ -46,7 +46,7 @@ permalink: /:year/:title
 paginate: 50
 
 # Excludes
-exclude: [Gemfile, Gemfile.lock, tale.gemspec]
+exclude: [Gemfile, Gemfile.lock, tale.gemspec, build.sh]
 
 # Disqus (Set to your disqus id)
 disqus:
