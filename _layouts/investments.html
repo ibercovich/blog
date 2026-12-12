@@ -162,7 +162,7 @@ layout: default
     var container = document.getElementById('investmentsContainer');
     var html = '';
     if (data.principal) html += cardGrid('Principal Investments', data.principal, true);
-    if (data.scop) html += cardGrid("ScOp's Investments", data.scop, false);
+    if (data.scop) html += cardGrid('Other ScOp Investments', data.scop, false);
     if (data.personal) html += cardGrid('Personal Investments', data.personal, false);
     container.innerHTML = html;
   }
