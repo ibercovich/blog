@@ -80,6 +80,18 @@ layout: default
     margin-top: 0.25rem;
   }
 
+  .card-note a {
+    color: inherit;
+    text-decoration: underline;
+    text-decoration-color: #ddd;
+    text-underline-offset: 2px;
+    transition: color 0.15s ease;
+  }
+
+  .card-note a:hover {
+    color: #333;
+  }
+
   @media (max-width: 600px) {
     .cards-grid {
       grid-template-columns: repeat(2, 1fr);
@@ -135,7 +147,11 @@ layout: default
       h += '<div class="card">';
       h += '<div class="card-name">' + link(co) + '</div>';
       if (detailed && co.role) h += '<div class="card-badge">' + esc(co.role) + '</div>';
-      if (detailed && co.notes) h += '<div class="card-note">' + esc(co.notes) + '</div>';
+      if (detailed && co.notes) {
+        var note = esc(co.notes);
+        if (co.notesUrl) note = '<a href="' + co.notesUrl + '" target="_blank" rel="noopener">' + note + '</a>';
+        h += '<div class="card-note">' + note + '</div>';
+      }
       h += '</div>';
     }
     h += '</div>';

@@ -8,12 +8,14 @@ permalink: /investments/
 <script>
 window.__INVESTMENTS = {
   principal: [
+    { name: "Gry AI", url: "https://gry.ai/" },
+    { name: "Artiphishell", url: "https://www.artiphishell.com/" },
     { name: "ChipAgents", url: "https://chipagents.ai/" },
     { name: "Rogo", url: "https://rogo.ai/" },
     { name: "Unwrap", url: "https://www.unwrap.ai/" },
     { name: "PromptLayer", url: "https://www.promptlayer.com/" },
     { name: "Userpilot", url: "https://userpilot.com/" },
-    { name: "HeyTutor", url: "https://heytutor.com/" },
+    { name: "HeyTutor", url: "https://heytutor.com/", notes: "Acquired by ESS", notesUrl: "https://www.prnewswire.com/news-releases/ess-announces-acquisition-of-heytutor-expanding-k-12-workforce-solutions-with-tutoring-and-academic-intervention-services-302879932.html" },
     { name: "Yogi", url: "https://www.meetyogi.com/" },
     { name: "Voyager Portal", url: "https://www.voyagerportal.com/" },
     { name: "Graphiq", notes: "Acquired by Amazon" }
@@ -43,7 +45,11 @@ window.__INVESTMENTS = {
     { name: "Designalytics", url: "https://www.designalytics.com/" },
     { name: "Cloverleaf", url: "https://cloverleaf.me/" },
     { name: "Surfline", url: "https://www.surfline.com/" },
-    { name: "Spacture", url: "https://www.spacture.ai/" }
+    { name: "Spacture", url: "https://www.spacture.ai/" },
+    { name: "Litem", url: "https://www.litem.com/" },
+    { name: "Hermes Vision", url: "https://hermesvision.io/" },
+    { name: "AsycliQ", url: "https://asycliq.com/" },
+    { name: "Rynse", url: "https://www.gorynse.com/" }
   ],
   personal: [
     { name: "Antithesis", url: "https://antithesis.com/" },
@@ -69,7 +75,13 @@ window.__INVESTMENTS = {
     { name: "Quaise Energy", url: "https://www.quaise.com/" },
     { name: "Mulberry Industries", url: "https://www.mulberryindustries.com/" },
     { name: "Made by Thomas", url: "https://madebythomas.ai/" },
-    { name: "Strange Loop Research", url: "https://strangeloopresearch.com/" }
+    { name: "Strange Loop Research", url: "https://strangeloopresearch.com/" },
+    { name: "Robocurve", url: "https://robocurve.org/" },
+    { name: "OrqaFPV", url: "https://orqafpv.com/" },
+    { name: "Galilei", url: "https://www.galileilabs.ai/" },
+    { name: "Nox Metals", url: "https://www.noxmetals.co/" },
+    { name: "Rainmaker", url: "https://www.rainmaker.com/" },
+    { name: "Cuties!", url: "https://cuties.app/" }
   ]
 };
 </script>
