@@ -22,6 +22,12 @@ layout: default
     margin-bottom: 1rem;
   }
 
+  .inv-section-note {
+    font-weight: 400;
+    letter-spacing: 0.02em;
+    text-transform: none;
+  }
+
   .cards-grid {
     display: grid;
     grid-template-columns: repeat(3, 1fr);
@@ -161,7 +167,7 @@ layout: default
     var container = document.getElementById('investmentsContainer');
     var html = '';
     if (data.principal) html += cardGrid('Notable Fund Investments', data.principal, true);
-    if (data.personal) html += cardGrid('Personal Investments', data.personal, false);
+    if (data.personal) html += cardGrid('Personal Investments <span class="inv-section-note">(small checks, SPVs, syndicates, etc)</span>', data.personal, false);
     if (data.scop) html += cardGrid('Other ScOp Investments', data.scop, false);
     container.innerHTML = html;
   }
