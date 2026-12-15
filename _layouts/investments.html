@@ -160,7 +160,7 @@ layout: default
   function render() {
     var container = document.getElementById('investmentsContainer');
     var html = '';
-    if (data.principal) html += cardGrid('Notable Investments', data.principal, true);
+    if (data.principal) html += cardGrid('Notable Fund Investments', data.principal, true);
     if (data.personal) html += cardGrid('Personal Investments', data.personal, false);
     if (data.scop) html += cardGrid('Other ScOp Investments', data.scop, false);
     container.innerHTML = html;
