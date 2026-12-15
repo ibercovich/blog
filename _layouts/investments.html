@@ -118,7 +118,6 @@ layout: default
 
 <div class="post">
   <h1 class="post-title">Investments</h1>
-  <p class="post-info" style="font-style: italic;">I've organized my investments in 3 categories. Investments where I was a principal (board member, negotiated, sourced, operated), other investments ScOp VC made, and personal investments via syndicates and F&amp;F rounds.</p>
   <div class="post-line"></div>
 
   <div id="investmentsContainer"></div>
@@ -161,9 +160,9 @@ layout: default
   function render() {
     var container = document.getElementById('investmentsContainer');
     var html = '';
-    if (data.principal) html += cardGrid('Principal Investments', data.principal, true);
-    if (data.scop) html += cardGrid('Other ScOp Investments', data.scop, false);
+    if (data.principal) html += cardGrid('Notable Investments', data.principal, true);
     if (data.personal) html += cardGrid('Personal Investments', data.personal, false);
+    if (data.scop) html += cardGrid('Other ScOp Investments', data.scop, false);
     container.innerHTML = html;
   }
 
