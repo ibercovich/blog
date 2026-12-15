@@ -71,7 +71,7 @@ window.__INVESTMENTS = {
     { name: "Lebane", url: "https://www.lebane.app/" },
     { name: "Baris", url: "https://everybaris.com/" },
     { name: "Propin", url: "https://propin.ai/" },
-    { name: "Harbor", url: "https://harborframework.com/" },
+    { name: "Manifest (Harbor)", url: "https://www.manifest.sh/" },
     { name: "Quaise Energy", url: "https://www.quaise.com/" },
     { name: "Mulberry Industries", url: "https://www.mulberryindustries.com/" },
     { name: "Made by Thomas", url: "https://madebythomas.ai/" },
