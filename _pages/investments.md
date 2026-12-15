@@ -14,12 +14,12 @@ window.__INVESTMENTS = {
     { name: "Rogo", url: "https://rogo.ai/" },
     { name: "Pangram", url: "https://www.pangram.com/" },
     { name: "Unwrap", url: "https://www.unwrap.ai/" },
-    { name: "Userpilot", url: "https://userpilot.com/" },
     { name: "HeyTutor", url: "https://heytutor.com/", notes: "Acquired by ESS", notesUrl: "https://www.prnewswire.com/news-releases/ess-announces-acquisition-of-heytutor-expanding-k-12-workforce-solutions-with-tutoring-and-academic-intervention-services-302879932.html" },
     { name: "Graphiq", notes: "Acquired by Amazon" }
   ],
   scop: [
     { name: "PromptLayer", url: "https://www.promptlayer.com/" },
+    { name: "Userpilot", url: "https://userpilot.com/" },
     { name: "Yogi", url: "https://www.meetyogi.com/" },
     { name: "Pearly", url: "https://www.pearly.co/" },
     { name: "FlipCX", url: "https://flipcx.com/" },
