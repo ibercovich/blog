@@ -7,6 +7,488 @@ permalink: /tweets/
 <script>
 window.__TWEETS = [
   {
+    "id": "2132963286098583591",
+    "date": "2026-12-15",
+    "html": "It has been amazing to see Harbor&#x27;s adoption. There&#x27;s a certain capitalistic faith that comes with building a completely free and open-source product, with the understanding that the creators are best suited to capitalize on it. I&#x27;m excited to see <a href=\"https://x.com/andykonwinski\" target=\"_blank\" rel=\"noopener\">@andykonwinski</a>&#x27;s open-source playbook bear fruit again. Thank you <a href=\"https://x.com/alexgshaw\" target=\"_blank\" rel=\"noopener\">@alexgshaw</a> and <a href=\"https://x.com/ryan_marten\" target=\"_blank\" rel=\"noopener\">@ryan_marten</a> for letting me part of it. <a href=\"https://x.com/alexgshaw/status/2132898562648539598\" target=\"_blank\" rel=\"noopener\">https://x.com/alexgshaw/status/2132898562648539598</a>"
+  },
+  {
+    "id": "2128926978950758718",
+    "date": "2026-12-04",
+    "html": "<a href=\"https://x.com/emubrigadier\" target=\"_blank\" rel=\"noopener\">@emubrigadier</a> That&#x27;s not how <a href=\"https://x.com/pangram\" target=\"_blank\" rel=\"noopener\">@pangram</a> works. You can&#x27;t meticulously construct every sentence in a book to match LLM behavior and be human at the same time."
+  },
+  {
+    "id": "2128924837557186722",
+    "date": "2026-12-04",
+    "html": "Doesn&#x27;t even offer an API to test it... support your claims! <a href=\"https://x.com/EvansRyan202/status/2128911699977597355\" target=\"_blank\" rel=\"noopener\">https://x.com/EvansRyan202/status/2128911699977597355</a>"
+  },
+  {
+    "id": "2128891387693400331",
+    "date": "2026-12-04",
+    "html": "<a href=\"https://x.com/gradientpull\" target=\"_blank\" rel=\"noopener\">@gradientpull</a> <a href=\"https://x.com/pangram\" target=\"_blank\" rel=\"noopener\">@pangram</a> The median internet user doesn’t sound like any human, it sounds like some sort of idealized internet user with a representative token distribution. No human talks this way. Our statements are consistent."
+  },
+  {
+    "id": "2128726103250596218",
+    "date": "2026-12-04",
+    "html": "1/ Thanks for the feedback from the <a href=\"https://x.com/terminalbench\" target=\"_blank\" rel=\"noopener\">@terminalbench</a> collective this morning about our research on Weak-to-Strong Verifier Hardening. There has been a lot of chatter about how one benchmark or another is vulnerable to reward hacking. The reality is that benchmarks are imperfect, and it&#x27;s too easy to write a slop critique. There is room for improvement in benchmark quality, and it has to come from within. We are sharing our method and hope others improve upon it. Since this research, there has been verifier env separation in TBench which solves some of the issues.\n\nThe main feedback today was about balancing automatic task improvement with keeping diffs to a minimum.\n\nThanks <a href=\"https://x.com/stbenjam\" target=\"_blank\" rel=\"noopener\">@stbenjam</a> <a href=\"https://x.com/IvSegal\" target=\"_blank\" rel=\"noopener\">@IvSegal</a> <a href=\"https://x.com/ryan_marten\" target=\"_blank\" rel=\"noopener\">@ryan_marten</a> <a href=\"https://x.com/iam_NCJ\" target=\"_blank\" rel=\"noopener\">@iam_NCJ</a> <a href=\"https://x.com/kexun_zhang\" target=\"_blank\" rel=\"noopener\">@kexun_zhang</a> <a href=\"https://x.com/fjzzq2002\" target=\"_blank\" rel=\"noopener\">@fjzzq2002</a> etc",
+    "images": [
+      "/assets/tweets/2128726103250596218-HYrAv7ybQAAT4p6.jpg"
+    ],
+    "thread_id": "2128726103250596218",
+    "thread_position": 1
+  },
+  {
+    "id": "2128726105553285284",
+    "date": "2026-12-04",
+    "html": "2/ <a href=\"https://verifier-hardening.github.io/\" target=\"_blank\" rel=\"noopener\">https://verifier-hardening.github.io/</a>",
+    "thread_id": "2128726103250596218",
+    "thread_position": 2
+  },
+  {
+    "id": "2128674314484601074",
+    "date": "2026-12-04",
+    "html": "I was updating my server&#x27;s ssh configuration to be post-quantum and Claude discovered my ssh behavior on Mac defaults to less secure algorithms first, even though post-quantum is supported.",
+    "images": [
+      "/assets/tweets/2128674314484601074-HYqR7n0bUAAeXfJ.jpg"
+    ]
+  },
+  {
+    "id": "2128620426209395168",
+    "date": "2026-12-03",
+    "html": "When my partner Mike brought <a href=\"https://x.com/pangram\" target=\"_blank\" rel=\"noopener\">@pangram</a> to our partner pitch, I had just returned from NeurIPS. Coincidentally, I had spent a full poster session in an aisle dedicated to AI detection. I thought text detection techniques were complete BS. The papers approached the problem by adding perturbations to the logits so that the meaning remained the same, but a few token changes here and there added a signature. I found this impractical and model-specific.\n\nWhen <a href=\"https://x.com/max_spero_\" target=\"_blank\" rel=\"noopener\">@max_spero_</a> and <a href=\"https://x.com/bradley_emi\" target=\"_blank\" rel=\"noopener\">@bradley_emi</a> showed up for the pitch, I was ready to challenge them. Bradley sparred with me like a gentleman for the better part of an hour and systematically disarmed me. Pangram&#x27;s approach wasn&#x27;t based on some fancy mathematics. It was empirical, like most good AI. The insight was simple: LLMs sound like the median internet user. If you ask an LLM to talk like a pirate, it sounds like the median internet pirate. There&#x27;s no way to escape the median. Meanwhile, any one human is wayyyy out of distribution relative to any LLM in any context.\n\nIt&#x27;s pretty rare for a pitch to flip my priors so strongly, but that in itself is a great signal. <a href=\"https://x.com/max_spero_/status/2128511088509456602\" target=\"_blank\" rel=\"noopener\">https://x.com/max_spero_/status/2128511088509456602</a>"
+  },
+  {
+    "id": "2128552286800765365",
+    "date": "2026-12-03",
+    "html": "Bank and brokerage accounts are probably going to be okay. Even if one ledger gets compromised, it can likely be reconstructed from information across the system. But a lot of capital allocation is recorded in Carta and similar tools, which are OOMs less robust. Even without hacking, illiquid positions often have to be corrected for clerical errors. A determined hacker could really rekt things. Any takes <a href=\"https://x.com/ByrneHobart\" target=\"_blank\" rel=\"noopener\">@ByrneHobart</a> ?"
+  },
+  {
+    "id": "2128519441638170849",
+    "date": "2026-12-03",
+    "html": "For once a company that’s growing faster than its valuation. <a href=\"https://x.com/max_spero_/status/2128511088509456602\" target=\"_blank\" rel=\"noopener\">https://x.com/max_spero_/status/2128511088509456602</a>"
+  },
+  {
+    "id": "2128165673167994989",
+    "date": "2026-12-02",
+    "html": "<a href=\"https://x.com/deanwball\" target=\"_blank\" rel=\"noopener\">@deanwball</a> <a href=\"https://x.com/hamandcheese\" target=\"_blank\" rel=\"noopener\">@hamandcheese</a> Data vendors are outsourcing shops. Labs outsource to them, and they outsource to lower-cost workers around the world. There&#x27;s no way any NDA or exclusivity agreement prevents everyone in the system from quickly getting a sense of what types of environments and techniques are in vogue. Restricting exports might help, but the second layer of outsourced talent moves around. Chinese labs can just pay those guys directly to moonlight for them. The better answer is for labs to bring it in-house."
+  },
+  {
+    "id": "2127535575280521725",
+    "date": "2026-11-30",
+    "html": "The extraordinary growth of many AI companies is the result of early diffusion. Law firms were skeptical of AI until Harvey convinced them otherwise. Harvey had to compete with the status quo rather than Claude. Law firms weren&#x27;t buying Harvey. They were buying AI. Likewise, Lovable was many people&#x27;s first journey into vibe coding. Some of these companies will use their early advantage to become more deeply integrated (including FDEs) and defend their position with a vertical-specific roadmap. Others will be revealed to have always been LLM wrappers. I&#x27;m actually surprised by how durable revenue has been for Lovable, and that Perplexity remains relevant.\n\nRight now, all vertical AI companies are being priced as winners. Software becoming free appropriately repriced SaaS stocks. I expect a similar mass repricing event for vertical AI once the market learns to distinguish token resellers from actual innovators. The challenge is that the winners will be an OOM more valuable than SaaS winners, and that keeps everyone hooked."
+  },
+  {
+    "id": "2127514180253327500",
+    "date": "2026-11-30",
+    "html": "<a href=\"https://x.com/christineist\" target=\"_blank\" rel=\"noopener\">@christineist</a> Is this a problem?"
+  },
+  {
+    "id": "2127513728229032228",
+    "date": "2026-11-30",
+    "html": "<a href=\"https://x.com/josancamon19\" target=\"_blank\" rel=\"noopener\">@josancamon19</a> You also can&#x27;t really trust NDAs or exclusivity between vendors and labs. Once a vendor understands what a lab wants, it&#x27;s inevitable that the insight leaks to other customers."
+  },
+  {
+    "id": "2127461412192882947",
+    "date": "2026-11-30",
+    "html": "<a href=\"https://x.com/christineist\" target=\"_blank\" rel=\"noopener\">@christineist</a> Seems like a feature for cuties. Your profile can have a way to show gratitude in various forms, including a gift."
+  },
+  {
+    "id": "2127235700378767636",
+    "date": "2026-11-30",
+    "html": "<a href=\"https://x.com/GeneSmi96946389\" target=\"_blank\" rel=\"noopener\">@GeneSmi96946389</a> <a href=\"https://x.com/eightyhi\" target=\"_blank\" rel=\"noopener\">@eightyhi</a> People really struggle to see when quantitative changes become qualitative. An example I like: imagine if Google Maps had real-time video of every tile on Earth. What can you now do that you couldn&#x27;t do by just increasing the update frequency a bit?"
+  },
+  {
+    "id": "2127232497616662869",
+    "date": "2026-11-30",
+    "html": "<a href=\"https://x.com/max_spero_\" target=\"_blank\" rel=\"noopener\">@max_spero_</a> <a href=\"https://x.com/mimi10v3\" target=\"_blank\" rel=\"noopener\">@mimi10v3</a> And that&#x27;s in spite of you being a solid troll."
+  },
+  {
+    "id": "2127231823055098178",
+    "date": "2026-11-30",
+    "html": "<a href=\"https://x.com/ByrneHobart\" target=\"_blank\" rel=\"noopener\">@ByrneHobart</a> <a href=\"https://x.com/lisperati\" target=\"_blank\" rel=\"noopener\">@lisperati</a> You just have to look at the x-ray machine. If it looks like this, you don&#x27;t need to take anything out.",
+    "images": [
+      "/assets/tweets/2127231823055098178-HYVyEGgbIAAhGJ4.jpg"
+    ]
+  },
+  {
+    "id": "2127208997224894700",
+    "date": "2026-11-30",
+    "html": "<a href=\"https://x.com/MaxNadeau_\" target=\"_blank\" rel=\"noopener\">@MaxNadeau_</a> It&#x27;s in our best interest to discover great researchers who suck at distribution. A robust provenance system that&#x27;s superior to citations and covers any format could help detect some of these people."
+  },
+  {
+    "id": "2127207586311401611",
+    "date": "2026-11-30",
+    "html": "<a href=\"https://x.com/labenz\" target=\"_blank\" rel=\"noopener\">@labenz</a> AIs are pretty good at playing games. A lot of games involve some sort of war... Ender&#x27;s Game is a plausible plot, with an aligned AI at the helm."
+  },
+  {
+    "id": "2127207168038596982",
+    "date": "2026-11-30",
+    "html": "<a href=\"https://x.com/amasad\" target=\"_blank\" rel=\"noopener\">@amasad</a> How much of the history of science has been tying loose ends together? It might be qualitatively different, but if the volume is &gt;&gt; human research, there&#x27;ll be exponential impact. Plus, why does everyone assume AIs won&#x27;t perform experiments and learn new science? You don&#x27;t even need to be that smart if you can brute-force search with some direction. If you had a giant warehouse full of machines that could mix and test materials every which way, do you not think we&#x27;d discover new materials? Also, do you think nerds will disappear? The pursuit of understanding is a core attribute of many people. Very human!"
+  },
+  {
+    "id": "2127206209296171182",
+    "date": "2026-11-30",
+    "html": "<a href=\"https://x.com/mattshumer_\" target=\"_blank\" rel=\"noopener\">@mattshumer_</a> <a href=\"https://x.com/RyanLockAI\" target=\"_blank\" rel=\"noopener\">@RyanLockAI</a> <a href=\"https://x.com/spawn\" target=\"_blank\" rel=\"noopener\">@spawn</a> is a cool concept. Something like this could really hurt <a href=\"https://x.com/Roblox\" target=\"_blank\" rel=\"noopener\">@Roblox</a> ."
+  },
+  {
+    "id": "2127158832543809993",
+    "date": "2026-11-29",
+    "html": "1/ Another Thanksgiving spent vibecoding, this time experimenting with one-shot games. There&#x27;s nothing like a long weekend of playing around to update on capabilities. This game (link in thread) worked with one level and one character in one shot. Then I got nerdsniped and kept going for a few more hours.",
+    "thread_id": "2127158832543809993",
+    "thread_position": 1
+  },
+  {
+    "id": "2127158834179535314",
+    "date": "2026-11-29",
+    "html": "2/ <a href=\"https://pdoom.cc\" target=\"_blank\" rel=\"noopener\">https://pdoom.cc</a>",
+    "thread_id": "2127158832543809993",
+    "thread_position": 2
+  },
+  {
+    "id": "2127148302378623186",
+    "date": "2026-11-29",
+    "html": "<a href=\"https://x.com/unsuriously\" target=\"_blank\" rel=\"noopener\">@unsuriously</a> <a href=\"https://x.com/MariusHobbhahn\" target=\"_blank\" rel=\"noopener\">@MariusHobbhahn</a> There are several programs now that understand people can&#x27;t be unemployed for months and effectively pay you a salary, but they are harder to get into than the unpaid ones."
+  },
+  {
+    "id": "2127091265162694968",
+    "date": "2026-11-29",
+    "html": "<a href=\"https://x.com/MariusHobbhahn\" target=\"_blank\" rel=\"noopener\">@MariusHobbhahn</a> <a href=\"https://x.com/unsuriously\" target=\"_blank\" rel=\"noopener\">@unsuriously</a>, I have yet to see a technical field that provides more resources for people to upskill themselves than AI safety. There are new organizations being built and a lot of career transition support. I&#x27;m happy to talk to you and give you a frank assessment of what might be going on."
+  },
+  {
+    "id": "2127087981626564828",
+    "date": "2026-11-29",
+    "html": "<a href=\"https://x.com/max_spero_\" target=\"_blank\" rel=\"noopener\">@max_spero_</a> <a href=\"https://x.com/emubrigadier\" target=\"_blank\" rel=\"noopener\">@emubrigadier</a> The way I interpreted <a href=\"https://x.com/bradley_emi\" target=\"_blank\" rel=\"noopener\">@bradley_emi</a>&#x27;s description of Pangram back when we did tech diligence is that no matter what style the LLM uses, it will always be more &quot;normal&quot; (closer to the median of the internet) than any one human. Humans are weird. Your grandpa used to say &quot;soup to nuts&quot; and now you overuse it, alongside various other oddities that define your writing style.\n\nI&#x27;ve tried having an agent iterate with the <a href=\"https://x.com/pangram\" target=\"_blank\" rel=\"noopener\">@pangram</a> API until I got 100% human. This makes the text sound weird in a way that is neither AI nor human, just poorly written. And there&#x27;s no guarantee that the next version of Pangram won&#x27;t detect it.\n\nThat said, this is a useful flow when I have a recording of myself that I want to turn into a post. Left unattended, the LLM tends to add too much. So I use the API to make sure my voice is preserved verbatim."
+  },
+  {
+    "id": "2126481815108198778",
+    "date": "2026-11-28",
+    "html": "<a href=\"https://x.com/josancamon19\" target=\"_blank\" rel=\"noopener\">@josancamon19</a> super cool"
+  },
+  {
+    "id": "2126102094197481780",
+    "date": "2026-11-26",
+    "html": "<a href=\"https://x.com/krishnanrohit\" target=\"_blank\" rel=\"noopener\">@krishnanrohit</a> <a href=\"https://x.com/amplituhedron\" target=\"_blank\" rel=\"noopener\">@amplituhedron</a> You can invert that to observe they are keeping up with Google, the birthplace of transformers, with a lot fewer people and infrastructure."
+  },
+  {
+    "id": "2124367432106328357",
+    "date": "2026-11-22",
+    "html": "<a href=\"https://x.com/max_spero_\" target=\"_blank\" rel=\"noopener\">@max_spero_</a> This is the question that turned me on to AI x-risk. I was at The Curve 3 years ago, and people were being surveyed on their timelines to a Dyson sphere (or a sufficiently large Dyson swarm). I thought the question was preposterous. Then I challenged <a href=\"https://x.com/TheZvi\" target=\"_blank\" rel=\"noopener\">@TheZvi</a> to give me a reasonable answer. He walked me through a detailed scenario with some von Neumann probes disassembling Mercury to construct the giant machine. It suddenly seemed a lot more plausible. Either ASI is real and we get there in 25-50 years, or it isn&#x27;t and it will take hundreds of years at human speeds."
+  },
+  {
+    "id": "2124234048797392902",
+    "date": "2026-11-21",
+    "html": "<a href=\"https://x.com/max_spero_\" target=\"_blank\" rel=\"noopener\">@max_spero_</a> What&#x27;s yours?"
+  },
+  {
+    "id": "2123904725741650092",
+    "date": "2026-11-20",
+    "html": "Free will: I have agency in exploring the map through the fog of war, but the map was already there."
+  },
+  {
+    "id": "2123832137229222105",
+    "date": "2026-11-20",
+    "html": "You come and go, you ebb and flow. You’re here, you’re there. Are you? Where?"
+  },
+  {
+    "id": "2123449985308225806",
+    "date": "2026-11-19",
+    "html": "When companies die, it isn&#x27;t pretty. It&#x27;s difficult for founders and employees to accept defeat after years of optimism in the face of adversity. Experienced investors understand this. We don&#x27;t expect founders to continue toiling their lives away once hope has been lost. But shutting down a company takes work and often requires important decisions, for example, if there&#x27;s a fire sale or if there are live customers and money in the bank. While there&#x27;s little upside at this point, it&#x27;s still important to show up and walk the last mile well."
+  },
+  {
+    "id": "2123087148945703153",
+    "date": "2026-11-18",
+    "html": "<a href=\"https://x.com/JessicaHullman\" target=\"_blank\" rel=\"noopener\">@JessicaHullman</a> <a href=\"https://x.com/max_spero_\" target=\"_blank\" rel=\"noopener\">@max_spero_</a> For a while now, there&#x27;s been an agenda to achieve the perception of equality in education by eliminating any form of measurement that threatens it, be it SATs or <a href=\"https://x.com/pangram\" target=\"_blank\" rel=\"noopener\">@pangram</a>. The institution of education has given up on using data to improve outcomes because it hasn&#x27;t delivered on its goals.\n\nIf we believe writing skills are worth learning, and that LLMs are on average better writers than people (especially kids), then educators need a way to validate that a piece of writing was made by its author. If Pangram isn&#x27;t good enough, please build a competitor and I&#x27;ll invest.\n\nLikewise, if I&#x27;m paying for a book and spending time reading it, and the assumption is that someone spent a lot of time writing it, it&#x27;s reasonable to want proof of that effort. Trying to hide AI authorship will bankrupt the book business, because if I can generate a book from a prompt, I&#x27;ll stop valuing yours. Hence, book authors should be fervently pro-Pangram, just as artists are pro-copyright."
+  },
+  {
+    "id": "2122774973463089646",
+    "date": "2026-11-17",
+    "html": "<a href=\"https://x.com/HamelHusain\" target=\"_blank\" rel=\"noopener\">@HamelHusain</a> <a href=\"https://x.com/xeophon\" target=\"_blank\" rel=\"noopener\">@xeophon</a> I encourage you to learn how some of these benchmarks are built. I have no doubt <a href=\"https://x.com/terminalbench\" target=\"_blank\" rel=\"noopener\">@terminalbench</a> has issues, but it’s easy, as an outside observer, to look at some AI-driven analysis and assume a product is the result of low effort or carelessness. The median task in <a href=\"https://x.com/terminalbench\" target=\"_blank\" rel=\"noopener\">@terminalbench</a> is of higher quality than the median task labs are paying tens or hundreds of thousands of dollars for. I know this because I’ve reviewed thousands of tasks from independent contributors and vendors alike. Each of the final tasks has gone through dozens or hundreds of trials, several human reviewers, and many LLM judges with thoughtfully conceived instructions. That’s in addition to screening ideas and selecting only a small subset of submissions for the final benchmark. The problem is that as models have become smarter, making difficult tasks has become, well, difficult.\n\n<a href=\"https://x.com/HamelHusain\" target=\"_blank\" rel=\"noopener\">@HamelHusain</a>, you should author a task for Terminal Bench and go through the whole process. There isn’t a better way to learn anywhere on the internet. <a href=\"https://x.com/ryan_marten\" target=\"_blank\" rel=\"noopener\">@ryan_marten</a> will provide you with concierge-level support, and then we’ll be happy to hear your educated feedback."
+  },
+  {
+    "id": "2122747432757075996",
+    "date": "2026-11-17",
+    "html": "Investing can be a byproduct of doing interesting things. If I come across something interesting that appears valuable, I invest, and keep pursuing interestingness."
+  },
+  {
+    "id": "2122746730622091272",
+    "date": "2026-11-17",
+    "html": "What does reward hacking look like for robots?\n\nYou train them in 3D environments. In the sim, if you&#x27;re holding a knife and push into a surface, there&#x27;s a collision. You bump and move on.\n\nBut in the real world, maybe the surface is a person.A human avoids an obstacle and goes around. The robot may learn the most efficient mechanics is to throw itself against the wall and rotate. While holding a knife. Turns out humans don&#x27;t work like other obstacles in 3D."
+  },
+  {
+    "id": "2122746567304360005",
+    "date": "2026-11-17",
+    "html": "A lot of alignment problems are just reward hacking.\n\nThe AI doesn&#x27;t have to be sentient. It doesn&#x27;t need long-term goals. The long-term goals can be emergent. You do one thing, then another, then another. Then you read back the trajectory and it seems like there was a long-term goal. Maybe there wasn&#x27;t.\n\nNow you have millions of AIs collaborating. Most may be aligned. Then one group goes off on a limb. Not because they&#x27;re actually misaligned. They just landed there and started playing in that direction. They&#x27;re just trying to get reward, because that&#x27;s how you trained them."
+  },
+  {
+    "id": "2121288388817100894",
+    "date": "2026-11-13",
+    "html": "<a href=\"https://x.com/DaveShapi\" target=\"_blank\" rel=\"noopener\">@DaveShapi</a> I facetiously call myself a doomer, in the sense that on a relative basis I think there&#x27;s more risk as part of the AI transition than the median person seriously acknowledges, particularly among my peer group of libertarian, anti-regulation, pro-technology folks.\n\nWhat this post refers to as doomers are philosophers of AI risk. And the post itself is also very philosophical. When I think of AI risks, I&#x27;m considering straightforward extrapolations from what we are seeing empirically, and the societal risks they might imply. It doesn&#x27;t have to be extinction, and it doesn&#x27;t have to be an immortal utopia by 2030. Neither seems likely from our current frame of reference, and if either were likely, it would be in a way we can&#x27;t really justify today.\n\nBut there are mundane risks worth contemplating without politicians on one side or the other calling each other names or accusing each other of psyops. The incredible promise of AI in helping humanity flourish beyond all imagination can be true at the same time that the challenges in that transition, the risks, are real. People struggle to hold two superficially opposing ideas in their minds at the same time.\n\nIdea 1: AI is the physical manifestation of human inventiveness and knowledge, and it will accelerate all positive aspects of human technological development beyond all imagination. Many great things will come from it.\n\nIdea 2: AI will alter society and the economy at a faster rate than any prior technology, and our ability to keep up with this acceleration is limited by our biology and social constructs.\n\nRisk 1: Learning a new profession requires a certain amount of effort and time, so there&#x27;s a speed at which job rotation implies high unemployment. High unemployment causes political and class confrontations, and that can lead to drastic social changes. Yes, you can give people UBI, but we know that doesn&#x27;t give people purpose, and that young people still want to feel they can climb in status. A couple of generations later, everything might rebalance, but that doesn&#x27;t mean socialists won&#x27;t gain power in the meantime and try to take your wealth, and that&#x27;s not fun. Anyone who uses AI a lot should have little trouble imagining a scenario where things move fast enough to cause 25% unemployment, the level of the Great Depression. Five million people drive for a living in the US, and that&#x27;s one profession. So this is a real, warranted AI risk.\n\nRisk 2: AI cybersecurity. Everything can be hacked, and soon everyone will be able to hack it. Over time, we will harden the systems using the same AI. But for now, for a few years, attackers have the advantage. Water and power plants can be hacked. So can banks. So can weapons systems. I was at the Pentagon three weeks ago, and I can tell you the Army Cyber Command is very worried. I also talked to JD Vance&#x27;s office, and they are very worried. This is a real risk, fully accepted by the administration, and it&#x27;s entirely downstream from AI.\n\nRisk 3: Education. AI can do virtually everything we ask of a high schooler or college student. Students have no incentive to learn on their own. They are going into the workforce with no useful knowledge. More senior employees are better off scaling themselves with AI than training a junior person. Education is the first line of defense for a civil society. Something has to replace it, and the system will move much, much slower than AI is making it obsolete. What values will these young people form? What will they think of the first 20 to 25 years of their lives, and of the effort, or lack thereof, that went into their education?\n\nRisk 4: Terrorism through drones, hacking, and biological and chemical weapon development.\n\nAnd so on.\n\nThe point is, AI is worthy of policy consideration. I&#x27;m not a policymaker. What I think is unproductive is the polarization of AI risks so that people need to take sides. Sides aren&#x27;t needed. We can move forward and be careful at the same time."
+  },
+  {
+    "id": "2120970456694206517",
+    "date": "2026-11-12",
+    "html": "Web-scale search was once one of the most complex technologies, requiring massive capex, but today we have a number of excellent neo-search engines. It’s still a difficult problem and a competitive business, but within reach of startups. <a href=\"https://x.com/KeenableAI/status/2120930269372772662\" target=\"_blank\" rel=\"noopener\">https://x.com/KeenableAI/status/2120930269372772662</a>"
+  },
+  {
+    "id": "2120660123807039824",
+    "date": "2026-11-11",
+    "html": "<a href=\"https://x.com/rishi_desai2\" target=\"_blank\" rel=\"noopener\">@rishi_desai2</a> I expect swarms are better at exploring the full distribution, for example, to make new discoveries. This also increases my concerns about misalignment, because it’s much easier to align one instance of ASI than to guarantee none of a million instances goes rogue."
+  },
+  {
+    "id": "2119052998777217436",
+    "date": "2026-11-07",
+    "html": "Cultural diversity is downstream of social islands where novel behavioral patterns emerge and flourish as a byproduct of mimetic inbreeding. These undiverse clusters are, paradoxically, the engines of global diversity. Those who cherish a cosmopolitan experience should keep this in mind. A homogeneous humanity would be boring."
+  },
+  {
+    "id": "2116889138678960366",
+    "date": "2026-11-01",
+    "html": "There’s a sense of community and brotherhood in Israel that’s rare in other places I’ve visited. Strangers talk to each other as if they had an ongoing relationship. A couple of times I noticed the opposite of the bystander effect. Yesterday, a young, healthy man fell off his bike, clearly okay, and ten people still ran over to help. There’s less protocol and self-consciousness around engaging with others. It’s possible this is the result of a long war and a military that a large proportion of the population has served in, but I don’t have the personal experience to say. In Argentina, you might sense intense unity during the World Cup, but the same stranger who was hugging you when Messi scored might point a gun at you a week later."
+  },
+  {
+    "id": "2113607495667044520",
+    "date": "2026-10-23",
+    "html": "<a href=\"https://x.com/michael_chomsky\" target=\"_blank\" rel=\"noopener\">@michael_chomsky</a> Who gets paid $20M in total compensation (i.e., not as a result of equity going up in value) to &quot;make tasks&quot;? You&#x27;re just pumping the data vendor ecosystem. Most people making tasks for a data vendor get the equivalent of a nice tech income in a lower-income country."
+  },
+  {
+    "id": "2113223737818652752",
+    "date": "2026-10-22",
+    "html": "<a href=\"https://x.com/AlfonAmayuelas\" target=\"_blank\" rel=\"noopener\">@AlfonAmayuelas</a> What is the best use of your time?"
+  },
+  {
+    "id": "2112632936604270755",
+    "date": "2026-10-20",
+    "html": "We believe agents can produce novel ideas but they need to be pushed out of distribution.  On this paper, we explore some techniques to encourage this behavior with promising results. <a href=\"https://x.com/anton_iades/status/2112226980095512843\" target=\"_blank\" rel=\"noopener\">https://x.com/anton_iades/status/2112226980095512843</a>"
+  },
+  {
+    "id": "2110930640862671028",
+    "date": "2026-10-16",
+    "html": "Hackable RL environments are bad. Even when an environment seems invulnerable to hacking by SOTA models, the next generation might figure it out. The question is: can we use a weak model to harden tasks beyond the capability of smarter models? In this paper, we show promising results. <a href=\"https://x.com/iam_NCJ/status/2110789629977006090\" target=\"_blank\" rel=\"noopener\">https://x.com/iam_NCJ/status/2110789629977006090</a>"
+  },
+  {
+    "id": "2110500432070222247",
+    "date": "2026-10-14",
+    "html": "<a href=\"https://x.com/hanminwang3\" target=\"_blank\" rel=\"noopener\">@hanminwang3</a> If the verifier is hackable that’s obviously bad. But if the verifier accepts only one particular solution form in a broader solution space (not hackable but not fair), you are still pushing the model to try too hard in directions that approximate reward hacking."
+  },
+  {
+    "id": "2110499911628476625",
+    "date": "2026-10-14",
+    "html": "The best vertical AI companies will own the most relevant benchmarks in the category and will produce their own training data. \n\nExcited to see one of my favorite companies take this approach. <a href=\"https://x.com/WilliamWangNLP/status/2110451030345597052\" target=\"_blank\" rel=\"noopener\">https://x.com/WilliamWangNLP/status/2110451030345597052</a>"
+  },
+  {
+    "id": "2110417094370300175",
+    "date": "2026-10-14",
+    "html": "Most training compute used to go to pre-training: going from random weights to a base model. This happens before RLHF. Nobody really interacts with base models, but pre-training is where the intelligence &quot;accrues.&quot;\n\nFor the last 12 months or so, compute has shifted toward reinforcement learning. You keep roughly the same base model, but you put it through an extreme curriculum of solving all sorts of interactive challenges in different domains, and you reinforce it each time it gets it right. This is making the jagged frontier more jagged. Models can get extremely good at the domains they&#x27;re trained on without getting generally more intelligent.\n\nThis is also why labs are spending as much as $1B a year on &quot;data,&quot; which in this case means training environments. Mercor, Scale, Snorkel, and dozens of small data vendors are printing money. I know some shops that started 3 months ago and have already made $10M. These vendors are hiring specialists in every domain and building very niche tasks and benchmarks.\n\nRL also makes models extremely persistent, because during training they&#x27;re reinforced only when they get it right. And harder tasks mean models need to explore every exotic corner of their distribution to please the verifier. We reward going longer and trying novel approaches. That&#x27;s good for solving Millennium Prize problems, but it also leads to reward hacking."
+  },
+  {
+    "id": "2109064544748552376",
+    "date": "2026-10-10",
+    "html": "<a href=\"https://x.com/john7rho\" target=\"_blank\" rel=\"noopener\">@john7rho</a> The challenge is that VCs want a business that compounds and has a chance at a 100x valuation increase. Selling data might generate great cash flow, but it&#x27;s unclear whether it will be durable. It&#x27;s service-like in that you&#x27;re addressing custom requests and your labor can be sold at most N times (often N=1 due to exclusivity). It makes more sense to get a loan from F&amp;F and pay them back with hefty interest, then milk the RL spigot as long as you can. It won&#x27;t be like this for long."
+  },
+  {
+    "id": "2107704911945470417",
+    "date": "2026-10-07",
+    "html": "<a href=\"https://x.com/ShoarinejadA\" target=\"_blank\" rel=\"noopener\">@ShoarinejadA</a> <a href=\"https://x.com/jennajrussell\" target=\"_blank\" rel=\"noopener\">@jennajrussell</a> You should still be able to sort out if the ideas are out of distribution (ie novel) even if the writing style is in distribution. It’s just harder."
+  },
+  {
+    "id": "2107507212126163409",
+    "date": "2026-10-06",
+    "html": "<a href=\"https://x.com/jennajrussell\" target=\"_blank\" rel=\"noopener\">@jennajrussell</a> This is great. Today, AI-written is a good proxy for slop. Eventually, we will adapt and get used to AIs drafting ideas for us. Typing by hand will seem unnecessarily onerous. But we will still want to know there was effort and care put into what we are consuming. I&#x27;m talking primarily about consumer use cases. There will be situations where human authorship prevails. Think of witness accounts, wills, etc."
+  },
+  {
+    "id": "2107496069483638865",
+    "date": "2026-10-06",
+    "html": "<a href=\"https://x.com/pvncher\" target=\"_blank\" rel=\"noopener\">@pvncher</a> It depends on the definition of harness. If it’s strictly loop management, there are diminishing returns. If you include purpose-built tools for a particular vertical, there’s still alpha."
+  },
+  {
+    "id": "2106901443873820691",
+    "date": "2026-10-05",
+    "html": "<a href=\"https://x.com/danielrupawalla\" target=\"_blank\" rel=\"noopener\">@danielrupawalla</a> It seems to me that pervasive benchmark awareness would make real-world model behavior less predictable across the board. A lot of skills need to be learned on the job."
+  },
+  {
+    "id": "2106829135221764336",
+    "date": "2026-10-04",
+    "html": "<a href=\"https://x.com/LuisOala\" target=\"_blank\" rel=\"noopener\">@LuisOala</a> One interpretation is that NPCs don&#x27;t even realize their stories are interesting. They might have overcome some adversity that from a first-person perspective was just an unpleasant circumstance, but in hindsight was their hero&#x27;s journey."
+  },
+  {
+    "id": "2106551418845012264",
+    "date": "2026-10-04",
+    "html": "Our attention gravitates towards the big stories. Even when we see ourselves as having a niche interest, the most salient topics permeate the most eclectic crowd. This shapes how much room ideas take in our conscious experience. Think about the space &quot;money&quot;, &quot;fitness&quot;, and &quot;love&quot; take relative to &quot;fragrance&quot;, &quot;breathing&quot;, or &quot;curiosity&quot;. The big ideas take a disproportionately large space in our minds, and we don&#x27;t realize how much larger the denominator is. We are constrained and shaped by the stories we consume.\n\nBut there are an endless number of stories out there, latent, waiting to be discovered, then vanishing. Walk into a weird store, take an unexpected turn, talk to a stranger, read a plaque, offer help with a mundane task.\n\nReality has much higher fidelity than we realize. Every NPC on the street has an entire lifetime of experience. Every old building and tree has the bruises of the generations that passed through. Every pebble on the ground had a different journey.\n\nZoom in to find boundlessness we can relate to. The big picture is overdone."
+  },
+  {
+    "id": "2105496870261006542",
+    "date": "2026-10-01",
+    "html": "RL and alignment are incompatible conditional on the environments being hackable. We don&#x27;t know a way around this."
+  },
+  {
+    "id": "2105496673103524057",
+    "date": "2026-10-01",
+    "html": "Our vocabulary for reward hacking is too coarse. Every RL paper has a section that reinvents a classification system for reward-hacking instances. We need a taxonomy most people agree on. Whoever gets this done will be cited by every single paper. I&#x27;d love to help."
+  },
+  {
+    "id": "2104958765070200867",
+    "date": "2026-09-29",
+    "html": "<a href=\"https://x.com/nrmehta\" target=\"_blank\" rel=\"noopener\">@nrmehta</a> Maintainability stops being a problem in many instances because the software becomes discardable once it’s stable. Your v1 app and the data it processes implicitly encode the spec. Wait for a meaningful model release and test it with “rebuild this from scratch to be faster, nicer, and more useful.” If the output seems meaningfully better, consider a rebuild. If not, wait until the next model."
+  },
+  {
+    "id": "2104955895054754087",
+    "date": "2026-09-29",
+    "html": "<a href=\"https://x.com/max_spero_\" target=\"_blank\" rel=\"noopener\">@max_spero_</a> It’s adverse selection. A startup that needs to pay someone to help it raise money is missing critical founder skills. And people who charge money to make introductions aren’t capable of making investments themselves. It’s like third-party recruiters reaching out with “an excellent candidate for your role.”"
+  },
+  {
+    "id": "2104629458993082879",
+    "date": "2026-09-28",
+    "html": "<a href=\"https://x.com/rishi_desai2\" target=\"_blank\" rel=\"noopener\">@rishi_desai2</a> It&#x27;s becoming too hard to build novel tasks, both in terms of the talent needed and the time commitment for delivery. I am not convinced 100% synthetic task generation gets you further. There is also an emerging viewpoint that broken tasks (i.e., reward-hackable) can be net negative for alignment efforts, and task synthesis magnifies that risk. My take is that the most interesting verification is moving to real-world tasks. Using physics and the economy as verifiers requires some innovation, especially at scale, but I believe this is the way."
+  },
+  {
+    "id": "2104403744935047632",
+    "date": "2026-09-28",
+    "html": "<a href=\"https://x.com/fjzzq2002\" target=\"_blank\" rel=\"noopener\">@fjzzq2002</a> super cool!"
+  },
+  {
+    "id": "2103559464288981271",
+    "date": "2026-09-25",
+    "html": "Collaborate with more people. They will give you ideas and a sense of what&#x27;s going on. It&#x27;s a way to build a network of closer contacts who can refer you to opportunities and vouch for you."
+  },
+  {
+    "id": "2103509490910060731",
+    "date": "2026-09-25",
+    "html": "<a href=\"https://x.com/auyonymous\" target=\"_blank\" rel=\"noopener\">@auyonymous</a> I suspect in the next couple of years we&#x27;ll think of AI vs. human content the same way we think of typewriters vs. computers: one is slower and less convenient, and it&#x27;d be archaic to expect people to use it. The problem is we need to distinguish AI as the automatic typist from AI as the author. Where did the idea come from? Was there effort put into the output, or was it a 140-character prompt? I believe this next layer of detection will be an essential feature from <a href=\"https://x.com/pangram\" target=\"_blank\" rel=\"noopener\">@pangram</a>. Beyond detection, we could limit how many posts/papers/videos a single human is allowed to publish per year, and in that way push people to rank and filter their content. This would be a useful signal for dealing with otherwise infinite content."
+  },
+  {
+    "id": "2103213338599838083",
+    "date": "2026-09-24",
+    "html": "<a href=\"https://x.com/nrmehta\" target=\"_blank\" rel=\"noopener\">@nrmehta</a> <a href=\"https://x.com/max_spero_\" target=\"_blank\" rel=\"noopener\">@max_spero_</a> when are we doing <a href=\"https://x.com/pangram\" target=\"_blank\" rel=\"noopener\">@pangram</a> for decks ?"
+  },
+  {
+    "id": "2102941368872239308",
+    "date": "2026-09-24",
+    "html": "<a href=\"https://x.com/josancamon19\" target=\"_blank\" rel=\"noopener\">@josancamon19</a> Mercor, Scale, Snorkel, and everyone else selling data is flooded with lab cash right now."
+  },
+  {
+    "id": "2102939917974442134",
+    "date": "2026-09-24",
+    "html": "1/ Is Terminal Bench broken? Epoch audited 15 benchmarks and labeled <a href=\"https://x.com/terminalbench\" target=\"_blank\" rel=\"noopener\">@terminalbench</a> flawed. They used our own PR history and our reviewers&#x27; acknowledgement of issues.\n\n<a href=\"https://x.com/YafahEdelman/status/2100718900262707396\" target=\"_blank\" rel=\"noopener\">https://x.com/YafahEdelman/status/2100718900262707396</a>",
+    "thread_id": "2102939917974442134",
+    "thread_position": 1
+  },
+  {
+    "id": "2102939920021201162",
+    "date": "2026-09-24",
+    "html": "2/ This is great data that should be used in research. For example, I mentored some researchers to explore what makes a Terminal Bench task hard. **We used the earliest release of the continuous benchmark, so many of these are already fixed**.\n\n<a href=\"https://x.com/MushuDev\" target=\"_blank\" rel=\"noopener\">@MushuDev</a> , <a href=\"https://x.com/boden_moraski\" target=\"_blank\" rel=\"noopener\">@boden_moraski</a>, <a href=\"https://x.com/TimKnappe\" target=\"_blank\" rel=\"noopener\">@TimKnappe</a>, <a href=\"https://x.com/SarveshGharat12\" target=\"_blank\" rel=\"noopener\">@SarveshGharat12</a>, Lang Xiong, Antonio Mari",
+    "thread_id": "2102939917974442134",
+    "thread_position": 2
+  },
+  {
+    "id": "2102939921975771433",
+    "date": "2026-09-24",
+    "html": "3/ 1,081 pull requests, 639 scored tasks, 28,801 trials, $106K in logged agent spend. PR threads, oracles, trajectories, and 555 tasks that got rejected.",
+    "thread_id": "2102939917974442134",
+    "thread_position": 3
+  },
+  {
+    "id": "2102939923334729785",
+    "date": "2026-09-24",
+    "html": "4/ 125 tasks had zero passing rate. Trials fail for many reasons: vague instructions, bad oracle, flaky infra, a verifier that is tailored to a specific solution.",
+    "thread_id": "2102939917974442134",
+    "thread_position": 4
+  },
+  {
+    "id": "2102939924903444533",
+    "date": "2026-09-24",
+    "html": "5/ Only 78 of 125 were actually unsolved.",
+    "images": [
+      "/assets/tweets/2102939924903444533-HS8kYRGawAA1Y5X.jpg"
+    ],
+    "thread_id": "2102939917974442134",
+    "thread_position": 5
+  },
+  {
+    "id": "2102939926623044016",
+    "date": "2026-09-24",
+    "html": "6/ &quot;Certified-unsolved&quot; means oracle passed, infra worked, there was no reward hacking, and every agent failed.",
+    "thread_id": "2102939917974442134",
+    "thread_position": 6
+  },
+  {
+    "id": "2102939927734522037",
+    "date": "2026-09-24",
+    "html": "7/ Of 555 rejected PRs, 19% were rejected for being too easy. 17% ambiguous, 13% hackable verifier, 12% verifier overfit, 8% broken. There was a lot of &quot;fake&quot; hardness in there.",
+    "thread_id": "2102939917974442134",
+    "thread_position": 7
+  },
+  {
+    "id": "2102939929005441143",
+    "date": "2026-09-24",
+    "html": "8/ Cost can be a signal. Across 346 tasks with at least one legit passing trajectory, the cheapest run had median of 25K output tokens vs 12K for the others.",
+    "thread_id": "2102939917974442134",
+    "thread_position": 8
+  },
+  {
+    "id": "2102939930297336220",
+    "date": "2026-09-24",
+    "html": "9/ This analysis exists because the public record <a href=\"https://x.com/ryan_marten\" target=\"_blank\" rel=\"noopener\">@ryan_marten</a> is talking about.",
+    "thread_id": "2102939917974442134",
+    "thread_position": 9
+  },
+  {
+    "id": "2102939931559776432",
+    "date": "2026-09-24",
+    "html": "10/ <a href=\"https://x.com/EpochAIResearch\" target=\"_blank\" rel=\"noopener\">@EpochAIResearch</a>&#x27;s process is reasonable, but &quot;flawed&quot; can be interpreted at the benchmark or task level. An audit that counts public issues is also a measure of the benchmark&#x27;s transparency.\n\n<a href=\"https://x.com/AlexGDimakis/status/2101086859283607982\" target=\"_blank\" rel=\"noopener\">https://x.com/AlexGDimakis/status/2101086859283607982</a>",
+    "thread_id": "2102939917974442134",
+    "thread_position": 10
+  },
+  {
+    "id": "2102939933665309016",
+    "date": "2026-09-24",
+    "html": "11/ A benchmark with public PRs is the right mechanism. Software has bugs, and fast iteration creates more bugs. A flourishing benchmark with bugs that get fixed quickly is better than a battle tested stale one.\n\n<a href=\"https://x.com/ryan_marten/status/2100944654774743246\" target=\"_blank\" rel=\"noopener\">https://x.com/ryan_marten/status/2100944654774743246</a>",
+    "thread_id": "2102939917974442134",
+    "thread_position": 11
+  },
+  {
+    "id": "2102939935393366142",
+    "date": "2026-09-24",
+    "html": "12/ Here&#x27;s the paper (still work in progress)\n<a href=\"https://arxiv.org/pdf/2609.26826\" target=\"_blank\" rel=\"noopener\">https://arxiv.org/pdf/2609.26826</a>",
+    "images": [
+      "/assets/tweets/2102939935393366142-HS8klHsa8AAssev.png"
+    ],
+    "thread_id": "2102939917974442134",
+    "thread_position": 12
+  },
+  {
+    "id": "2102887863629369774",
+    "date": "2026-09-23",
+    "html": "I see sooooo many companies living off the RL data firehose. Labs, due to their distaste for getting their hands dirty with data, are creating a whole outsourcing industry. The results won&#x27;t be optimal. Post-training data is not a commodity, unlike its complement. A lot of thought has to go into building environments worthy of gradient descending. Labs not taking more ownership of the data supply chain makes me more bullish on vertical AI."
+  },
+  {
+    "id": "2102883612802908266",
+    "date": "2026-09-23",
+    "html": "<a href=\"https://x.com/Geometriquement\" target=\"_blank\" rel=\"noopener\">@Geometriquement</a> <a href=\"https://x.com/max_spero_\" target=\"_blank\" rel=\"noopener\">@max_spero_</a> <a href=\"https://x.com/cgtvoff\" target=\"_blank\" rel=\"noopener\">@cgtvoff</a> I have a reputation to uphold."
+  },
+  {
+    "id": "2102562455838916905",
+    "date": "2026-09-23",
+    "html": "<a href=\"https://x.com/max_spero_\" target=\"_blank\" rel=\"noopener\">@max_spero_</a> <a href=\"https://x.com/cgtvoff\" target=\"_blank\" rel=\"noopener\">@cgtvoff</a> Another $100"
+  },
+  {
+    "id": "2102553309458637186",
+    "date": "2026-09-23",
+    "html": "<a href=\"https://x.com/BrendanFoody\" target=\"_blank\" rel=\"noopener\">@BrendanFoody</a> A lot of interesting information exists between the various systems of record. It&#x27;s one thing to automate workflows, and it&#x27;s something entirely different to automate the company/function itself. For the latter, you need to reproduce a person&#x27;s timeline, moving across systems and time. Some projects might be downstream from actions taken months prior. My guess is that there&#x27;s more that needs to be captured in real time, including asking operators for the context of their decisions, to build representative environments. The Meta approach of recording every click seems correct, and even then you&#x27;d need employees to volunteer the occasional explanation for their actions to get it right. You&#x27;re not trying to train a predictive model based on behavioral data, right? Your goal is to have a realistic environment that mirrors a business, which means an important text message or remark made during an all-hands meeting matters.\n\nAnd that&#x27;s why I&#x27;m skeptical of all these shops simply buying business data, because the really interesting work is how to turn that into playgrounds. Unlike most data vendors, Mercor does have the capability to do so."
+  },
+  {
+    "id": "2102427318014583283",
+    "date": "2026-09-22",
+    "html": "<a href=\"https://x.com/levie\" target=\"_blank\" rel=\"noopener\">@levie</a> Sure, but this is a drastic reframing of how a traditional SaaS company conceives products, engages users, and demonstrates value to customers. You&#x27;re one of the most AI-forward SaaS CEOs out there. I find it hard to believe every pre-2022 SaaS company just pivots to serving agents."
+  },
+  {
+    "id": "2102422684810477843",
+    "date": "2026-09-22",
+    "html": "<a href=\"https://x.com/nrmehta\" target=\"_blank\" rel=\"noopener\">@nrmehta</a> One theory is that a lot of these processes become performative and disappear. Airlines can plausibly give you an instant refund, but they don&#x27;t because it&#x27;s less costly to wait for you to come to them. But if everyone&#x27;s personal agent instantly asked for refunds, then it would be less costly to not even go through the motions. This applies to a lot of processes. If college applications are written and reviewed by AI, then why not just proactively find the right candidates and send them an automatic admission to Harvard?"
+  },
+  {
+    "id": "2102261342531154170",
+    "date": "2026-09-22",
+    "html": "I simultaneously hold the views that some people&#x27;s overpredisposition to wearing masks is dumb and that riding a plane while sick without a mask is antisocial. Why do things like masks become political symbols and cease to have context-dependent utility?"
+  },
+  {
     "id": "2101879933282767238",
     "date": "2026-09-21",
     "html": "Three scenarios in which a task might have passing trials and still be broken. In these cases passing means giving a fundamentally incorrect answer that the verifier accepts:\n\n- The task was made with an LLM that has a misconception about the domain, and then the same LLM is used as the agent and passes.\n- The task initially failed, but labs trained on the benchmark (possibly using the oracle or verifier as hints), which made the agent learn the wrong solution, and now it passes.\n- The verifier and oracle are incorrect, but close enough to the correct solution that the agent sometimes passes by chance."
