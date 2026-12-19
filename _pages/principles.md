@@ -262,6 +262,9 @@ A list of principles, organized into categories, in no particular order. Very fe
 * Don't believe everything you think.
 * There's who we think we should be and who we are best at being, and often they are not the same. - Me
 * "My biggest goal for myself is that my drift is back to real—back to the real me." — Chris Sacca
+* You can (& should) get paid to be increasingly yourself
+
+  * Develop your own taste, follow your weird curiosities, share how you think & make things that could've only come from you
 * To underestimate oneself is no more virtuous than to overestimate oneself.
 * Get busy living or get busy dying. — Stephen King
 
