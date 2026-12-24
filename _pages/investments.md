@@ -13,7 +13,7 @@ window.__INVESTMENTS = {
     { name: "ChipAgents", url: "https://chipagents.ai/" },
     { name: "Rogo", url: "https://rogo.ai/" },
     { name: "Pangram", url: "https://www.pangram.com/" },
-    { name: "Unwrap", url: "https://www.unwrap.ai/" },
+    { name: "Unwrap", url: "https://www.unwrap.ai/", notes: "Co-founder" },
     { name: "HeyTutor", url: "https://heytutor.com/", notes: "Acquired by ESS", notesUrl: "https://www.prnewswire.com/news-releases/ess-announces-acquisition-of-heytutor-expanding-k-12-workforce-solutions-with-tutoring-and-academic-intervention-services-302879932.html" },
     { name: "Graphiq", notes: "Acquired by Amazon" }
   ],
