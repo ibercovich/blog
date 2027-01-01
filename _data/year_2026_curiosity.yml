@@ -31,3 +31,6 @@ rows:
   - - { id: "31", width: 900, height: 675, tilt: -0.37, alt: "Five friends at dinner, with a snowy mountain outside the window" }
     - { id: "32", width: 900, height: 675, tilt: -0.94, alt: "Three people in ski helmets inside a red gondola" }
     - { id: "33", width: 900, height: 675, tilt: 0.58, alt: "Five friends around a table with beers" }
+  - - { id: "36", width: 900, height: 675, tilt: 0.74, alt: "A couple at a sunny overlook with the city and bay below" }
+    - { id: "34", width: 674, height: 900, tilt: -0.86, alt: "A man in a light green polo standing between palm trees" }
+    - { id: "35", width: 675, height: 900, tilt: 0.48, alt: "A man in a blue rain jacket holding a rainbow umbrella beside a waterfall" }
