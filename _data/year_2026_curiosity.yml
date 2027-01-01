@@ -23,6 +23,7 @@ rows:
     - { id: "22", width: 678, height: 900, tilt: -0.71, alt: "Three friends arm in arm outside a stadium, one in an Argentina shirt" }
   - - { id: "24", width: 900, height: 507, tilt: 0.73, alt: "A smiling graduate in cap and gown on the University of Massachusetts Amherst commencement screen" }
     - { id: "23", width: 900, height: 675, tilt: -0.53, alt: "A woman with short silver hair among orange and green succulents at dusk" }
+    - { id: "38", width: 900, height: 675, tilt: 0.68, alt: "Three friends smiling under an orange patio umbrella in a sunny courtyard" }
   - - { id: "25", width: 900, height: 675, tilt: 1.11, alt: "Two friends in a glass-walled lobby" }
     - { id: "26", width: 900, height: 675, tilt: -0.38, alt: "Two friends at a cafe table by tall windows" }
     - { id: "27", width: 675, height: 900, tilt: 0.93, alt: "Two friends at a railing in front of a forest waterfall" }
