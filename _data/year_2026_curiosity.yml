@@ -13,6 +13,7 @@ rows:
     - { id: "11", width: 675, height: 900, tilt: 1.1, alt: "Two mountain bikers in a green alpine meadow" }
     - { id: "12", width: 506, height: 900, tilt: -0.46, alt: "A Garmin watch showing a VO2 max of 53, rated superior" }
   - - { id: "13", width: 900, height: 675, tilt: 0.93, alt: "Two friends sharing grilled meats and fries at lunch" }
+    - { id: "37", width: 737, height: 900, tilt: -0.8, alt: "Two friends in colorful scarves smiling for a nighttime selfie in a crowd" }
     - { id: "15", width: 900, height: 675, tilt: 0.97, alt: "Four friends having drinks at a restaurant strung with colorful pennants" }
   - - { id: "16", width: 900, height: 675, tilt: -0.48, alt: "A large group in helmets and harnesses in a redwood forest" }
     - { id: "18", width: 675, height: 900, tilt: 0.58, alt: "A man at a festival wearing an inflatable swim ring" }
