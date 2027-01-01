@@ -1,0 +1,34 @@
+path: /assets/year-2026-curiosity/img
+rows:
+  - - { id: "01", width: 900, height: 675, tilt: -0.6, alt: "Three people smiling for a selfie by the sea at sunset" }
+    - { id: "02", width: 900, height: 675, tilt: 0.78, alt: "Four friends on a hike in front of a small waterfall" }
+    - { id: "03", width: 900, height: 675, tilt: -0.37, alt: "Friends gathered around a dinner table" }
+  - - { id: "04", width: 900, height: 675, tilt: 0.85, alt: "A couple smiling under a clear blue sky, with hills behind" }
+    - { id: "05", width: 900, height: 675, tilt: 1.1, alt: "Two friends in front of an ancient stone wall" }
+    - { id: "06", width: 900, height: 675, tilt: -0.52, alt: "Five people in a green sitting room with tall wooden windows" }
+  - - { id: "07", width: 900, height: 675, tilt: 0.58, alt: "Two men in suits in front of the United States Capitol" }
+    - { id: "08", width: 900, height: 675, tilt: -1.13, alt: "Selfie in Times Square, New York" }
+    - { id: "09", width: 900, height: 675, tilt: 0.51, alt: "Two people with a costumed horror clown at the Louder Than Life festival" }
+  - - { id: "10", width: 900, height: 675, tilt: -1.13, alt: "Selfie in front of a graffitied section of the Berlin Wall" }
+    - { id: "11", width: 675, height: 900, tilt: 1.1, alt: "Two mountain bikers in a green alpine meadow" }
+    - { id: "12", width: 506, height: 900, tilt: -0.46, alt: "A Garmin watch showing a VO2 max of 53, rated superior" }
+  - - { id: "13", width: 900, height: 675, tilt: 0.93, alt: "Two friends sharing grilled meats and fries at lunch" }
+    - { id: "14", width: 900, height: 675, tilt: 0.39, alt: "Two friends with AISB conference lanyards" }
+    - { id: "15", width: 900, height: 675, tilt: 0.97, alt: "Four friends having drinks at a restaurant strung with colorful pennants" }
+  - - { id: "16", width: 900, height: 675, tilt: -0.48, alt: "A large group in helmets and harnesses in a redwood forest" }
+    - { id: "18", width: 675, height: 900, tilt: 0.58, alt: "A man at a festival wearing an inflatable swim ring" }
+    - { id: "19", width: 900, height: 675, tilt: 0.31, alt: "Watching the World Cup in an Argentina shirt" }
+  - - { id: "20", width: 900, height: 675, tilt: 0.87, alt: "Three friends in the stands at a World Cup match, two in Spain shirts" }
+    - { id: "21", width: 675, height: 900, tilt: 1.15, alt: "Two friends laughing in the stands of a covered stadium" }
+    - { id: "22", width: 678, height: 900, tilt: -0.71, alt: "Three friends arm in arm outside a stadium, one in an Argentina shirt" }
+  - - { id: "24", width: 900, height: 507, tilt: 0.73, alt: "A smiling graduate in cap and gown on the University of Massachusetts Amherst commencement screen" }
+    - { id: "23", width: 900, height: 675, tilt: -0.53, alt: "A woman with short silver hair among orange and green succulents at dusk" }
+  - - { id: "25", width: 900, height: 675, tilt: 1.11, alt: "Two friends in a glass-walled lobby" }
+    - { id: "26", width: 900, height: 675, tilt: -0.38, alt: "Two friends at a cafe table by tall windows" }
+    - { id: "27", width: 675, height: 900, tilt: 0.93, alt: "Two friends at a railing in front of a forest waterfall" }
+  - - { id: "28", width: 900, height: 675, tilt: 0.82, alt: "Three friends on a sunny brick-lined street in Boston" }
+    - { id: "29", width: 900, height: 675, tilt: 1.0, alt: "Two friends waiting in airport seats" }
+    - { id: "30", width: 675, height: 900, tilt: -1.3, alt: "Three skiers on a sunny slope with snowy peaks behind" }
+  - - { id: "31", width: 900, height: 675, tilt: -0.37, alt: "Five friends at dinner, with a snowy mountain outside the window" }
+    - { id: "32", width: 900, height: 675, tilt: -0.94, alt: "Three people in ski helmets inside a red gondola" }
+    - { id: "33", width: 900, height: 675, tilt: 0.58, alt: "Five friends around a table with beers" }

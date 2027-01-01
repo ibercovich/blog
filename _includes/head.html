@@ -16,15 +16,22 @@
   {% endif %}
   {% if page.layout == 'trip' %}
   <link rel="stylesheet" href="{{ '/assets/trip.css' | relative_url }}">
+  {% elsif page.layout == 'letter' %}
+  <link rel="preload" href="{{ '/assets/fonts/la-belle-aurore/aurore.woff2' | relative_url }}" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="{{ '/assets/letter.css' | relative_url }}">
+  {% endif %}
+  {% if page.layout == 'trip' or page.layout == 'letter' %}
+  <link rel="stylesheet" href="{{ '/assets/photo-viewer.css' | relative_url }}">
   {% endif %}
 
-
+  {% unless page.layout == 'letter' %}
   <!-- Fonts -->
   <link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Inconsolata">
 
   <!-- Mermaid -->
   <script src="https://unpkg.com/mermaid@10/dist/mermaid.min.js"></script>
   <script>mermaid.initialize({ startOnLoad: true });</script>
+  {% endunless %}
 
   <!-- RSS -->
   {% feed_meta %}

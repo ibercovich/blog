@@ -1,7 +1,8 @@
 (() => {
-  const dialog = document.querySelector('.trip-lightbox');
-  const photos = Array.from(document.querySelectorAll('.trip-report .trip-photo a'));
-  if (!dialog || typeof dialog.showModal !== 'function' || !photos.length) return;
+  const dialog = document.querySelector('.photo-viewer');
+  if (!dialog || typeof dialog.showModal !== 'function') return;
+  const photos = Array.from(document.querySelectorAll(dialog.dataset.photos));
+  if (!photos.length) return;
 
   const image = dialog.querySelector('img');
   const caption = dialog.querySelector('figcaption');
@@ -25,9 +26,9 @@
     });
   });
 
-  dialog.querySelector('.trip-lightbox-close').addEventListener('click', () => dialog.close());
-  dialog.querySelector('.trip-lightbox-prev').addEventListener('click', () => show(current - 1));
-  dialog.querySelector('.trip-lightbox-next').addEventListener('click', () => show(current + 1));
+  dialog.querySelector('.photo-viewer-close').addEventListener('click', () => dialog.close());
+  dialog.querySelector('.photo-viewer-prev').addEventListener('click', () => show(current - 1));
+  dialog.querySelector('.photo-viewer-next').addEventListener('click', () => show(current + 1));
   dialog.addEventListener('click', (event) => {
     if (event.target === dialog) dialog.close();
   });
@@ -35,6 +36,19 @@
     if (event.key === 'ArrowLeft' || event.key === 'ArrowRight') {
       event.preventDefault();
       show(current + (event.key === 'ArrowLeft' ? -1 : 1));
+    }
+  });
+  let start;
+  dialog.addEventListener('touchstart', (event) => {
+    start = event.touches.length === 1 ? event.touches[0] : null;
+  }, { passive: true });
+  dialog.addEventListener('touchend', (event) => {
+    if (!start || window.visualViewport?.scale > 1) return;
+    const end = event.changedTouches[0];
+    const dx = end.clientX - start.clientX;
+    const dy = end.clientY - start.clientY;
+    if (Math.abs(dx) > 48 && Math.abs(dx) > Math.abs(dy) * 1.5) {
+      show(current + (dx > 0 ? -1 : 1));
     }
   });
   dialog.addEventListener('close', () => {

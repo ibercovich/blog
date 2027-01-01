@@ -1,0 +1,15 @@
+<!-- photos -->
+<section class="letter-photos" aria-label="Photographs">
+  {% for row in include.album.rows %}
+  <div class="letter-row">
+    {% for photo in row %}
+    {% assign path = include.album.path | append: '/' | append: photo.id %}
+    <a href="{{ path | append: '-l.jpg' | relative_url }}"
+       style="--ratio: calc({{ photo.width }} / {{ photo.height }}); --tilt: {{ photo.tilt }}deg">
+      <img src="{{ path | append: '-s.jpg' | relative_url }}" alt="{{ photo.alt | escape }}"
+           width="{{ photo.width }}" height="{{ photo.height }}" loading="lazy" decoding="async">
+    </a>
+    {% endfor %}
+  </div>
+  {% endfor %}
+</section>
