@@ -11,7 +11,7 @@ I recently read an observation that struggle is real but failure is imaginary. C
 
 Failure has a terminal connotation. If you failed at finding water, you are effectively dead. Instead, you wake up the next day and continue your search for water. It’s not a failure. It’s just taking longer than you hoped.
 
-A failure can only exist in an oppressive context we create for ourselves: “I must find water by end of day or I failed.” If the goal is just to find water, we can’t fail as long as we are alive. And if we died trying, maybe we never lived to see ourselves fail. But the struggle itself is real. We all struggle. But we fail less often than we think.
+A failure can only exist in an oppressive context we create for ourselves: “I must find water by end of day or I failed.” If the goal is just to find water, we can’t fail as long as we are alive. And if we died trying, maybe we never lived to see ourselves fail. The struggle itself is real. We all struggle. But we fail less often than we think.
 
 <!-- page -->
 
